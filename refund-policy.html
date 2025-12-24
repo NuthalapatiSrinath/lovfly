@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/animate.css">
+  <link rel="stylesheet" href="assets/css/flaticon.css">
+  <link rel="stylesheet" href="assets/css/magnific-popup.css">
+  <link rel="stylesheet" href="assets/css/odometer.css">
+  <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+  <link rel="stylesheet" href="assets/css/owl.theme.default.min.css">
+  <link rel="stylesheet" href="assets/css/nice-select.css">
+  <link rel="stylesheet" href="assets/css/jquery.animatedheadline.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="shortcut icon" href="assets/images/icon.png" type="image/x-icon">
+  <title>Lovfly</title>
+
+  <!-- Override styles: remove card backgrounds & force white text -->
+  <style>
+    /* Page background (optional) -- keep dark so white text is readable */
+    body {
+      background: #09090b !important;
+      color: #ffffff !important;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Header/menu links and breadcrumb */
+    .header-section,
+    .menu a,
+    .breadcrumb-area .title,
+    .breadcrumb-list a,
+    .breadcrumb-list li {
+      color: #ffffff !important;
+    }
+
+    /* Remove any card-like backgrounds used by theme for policy area */
+    .policy-container,
+    .policy-container * {
+      background: transparent !important;
+      box-shadow: none !important;
+      border: none !important;
+      color: #ffffff !important;
+    }
+
+    /* Remove the soft highlight and treat intro as plain white text on dark bg */
+    .policy-intro {
+      background: transparent !important;
+      border-left: 0 !important;
+      padding: 0 0 14px 0 !important;
+      margin-bottom: 18px !important;
+      color: #ffffff !important;
+      font-size: 16px !important;
+      line-height: 1.8 !important;
+      border-radius: 0 !important;
+    }
+
+    /* Section headings — keep them readable (white) */
+    .policy-section h3 {
+      color: #ffffff !important;
+      font-size: 20px !important;
+      margin: 8px 0 12px !important;
+      font-weight: 600 !important;
+      letter-spacing: 0.1px !important;
+    }
+
+    /* Bullets / paragraphs */
+    .policy-bullets,
+    .policy-section p {
+      color: #ffffff !important;
+      font-size: 16px !important;
+      line-height: 1.9 !important;
+      margin-bottom: 12px !important;
+    }
+
+    .policy-bullets li {
+      list-style: disc inside !important;
+      margin-bottom: 10px !important;
+    }
+
+    /* Contact block: make it simple and transparent */
+    .contact-block {
+      background: transparent !important;
+      padding: 0 !important;
+      margin: 8px 0 18px 0 !important;
+    }
+    .contact-block .label,
+    .contact-value,
+    .contact-block p {
+      color: #ffffff !important;
+    }
+
+    /* Divider: subtle light line */
+    .divider {
+      height: 1px !important;
+      width: 100% !important;
+      background: rgba(255,255,255,0.08) !important;
+      margin: 18px 0 !important;
+    }
+
+    /* Footer text */
+    .footer-section,
+    .footer-section .copyr-text,
+    .footer-section a {
+      color: #ffffff !important;
+    }
+
+    /* Make links visible */
+    a {
+      color: #ffffff !important;
+      text-decoration: underline !important;
+    }
+
+    /* Ensure shapes/images that create "cards" aren't prominent:
+       hide any heavy background images for the policy area specifically */
+    .policy-container .shape1,
+    .policy-container .shape2,
+    .policy-container .shape3 {
+      display: none !important;
+    }
+
+    /* Responsive tweaks (same look on small devices) */
+    @media (max-width: 768px) {
+      .policy-container { padding-left: 16px; padding-right: 16px; }
+      .policy-intro { font-size: 15px; padding: 0; }
+      .policy-section h3 { font-size: 18px; }
+      .policy-bullets { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- ==========Preloader (kept)========== -->
+  <div class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-icon"><span></span><span></span></div>
+    </div>
+  </div>
+  <div class="overlay"></div>
+  <a href="#" class="scrollToTop"><i class="fas fa-angle-up"></i></a>
+
+  <!-- Header -->
+  <header class="header-section">
+    <div class="container">
+      <div class="header-wrapper">
+        <div class="logo">
+          <a href="index.html"><img src="./assets/images/logo/logo.png" alt="logo"></a>
+        </div>
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">about us</a></li>
+          <li><a href="privacy-policy.html">privacy policy</a></li>
+          <li><a href="contact.html">contact us</a></li>
+          <li class="separator"><span>|</span></li>
+          <li><div class="serch-icon"><i class="fas fa-search"></i></div></li>
+          <li>
+            <div class="language-select">
+              <select class="select-bar">
+                <option value="">EN</option>
+                <option value="">IN</option>
+                <option value="">BN</option>
+              </select>
+            </div>
+          </li>
+        </ul>
+        <div class="header-bar d-lg-none"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="search-overlay">
+    <div class="close"><i class="fas fa-times"></i></div>
+    <form action="#"><input type="text" placeholder="Write what you want.."></form>
+  </div>
+
+  <!-- Breadcrumb -->
+  <section class="breadcrumb-area profile-bc-area">
+    <div class="container">
+      <div class="content">
+        <h2 class="title extra-padding">Refund policy</h2>
+        <ul class="breadcrumb-list extra-padding">
+          <li><a href="index.html">Home</a></li>
+          <li>Refund policy</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main policy content (clean, no cards, white text) -->
+  <main class="policy-container" role="main">
+    <!-- Content styles overwritten above; content structure unchanged -->
+    <div class="policy-intro">
+      At Lovfly App, we value our users and aim to provide a seamless experience. Please read our refund and cancellation policy carefully before making any purchase.
+    </div>
+
+    <section class="policy-section" id="cancellations">
+      <h3>1. Cancellations</h3>
+      <ul class="policy-bullets">
+        <li>Once a subscription or payment has been successfully processed, cancellations are not permitted for the ongoing billing cycle.</li>
+        <li>You may, however, cancel your auto-renewal at any time from your account settings. The subscription will remain active until the end of the paid period.</li>
+      </ul>
+    </section>
+
+    <section class="policy-section" id="refunds">
+      <h3>2. Refunds</h3>
+      <ul class="policy-bullets">
+        <li>We offer refunds only under specific circumstances, such as:</li>
+        <li>If you were charged multiple times for the same transaction due to a technical error.</li>
+        <li>If you did not receive the purchased service due to a verified technical issue on our platform.</li>
+        <li>Refund requests must be submitted within the timeframe stated in the purchase confirmation or within 7 working days of the transaction date (unless otherwise specified).</li>
+        <li>Approved refunds will be processed back to the original payment method within 7–10 business days.</li>
+      </ul>
+    </section>
+
+    <section class="policy-section" id="non-refundable">
+      <h3>3. Non-Refundable Payments</h3>
+      <ul class="policy-bullets">
+        <li>Payments made for successfully delivered services, subscriptions, or premium features are non-refundable.</li>
+        <li>Refunds will not be provided for changes of mind, dissatisfaction with matches, or non-usage of the service.</li>
+      </ul>
+    </section>
+
+    <section class="policy-section" id="request-refund">
+      <h3>4. How to Request a Refund</h3>
+      <p>To request a refund, please contact us at:</p>
+
+      <div class="contact-block">
+        <span class="label">Email:</span>
+        <div class="contact-value"><a href="mailto:aadhvicorppvtltd@gmail.com">aadhvicorppvtltd@gmail.com</a></div>
+
+        <span class="label">Phone:</span>
+        <div class="contact-value">+91-8686818384</div>
+
+        <p>Our support team will review your request and respond within 48 hours.</p>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <div class="policy-footer-lines">
+      <strong>Lovfly</strong>
+      <span>aadhvicorppvtltd@gmail.com</span>
+      <span>+91 8686818384</span>
+    </div>
+  </main>
+
+  <!-- Footer (kept, text forced white by overrides) -->
+  <footer class="footer-section">
+    <img class="shape1" src="assets/images/footer/f-shape.png" alt="">
+    <img class="shape2" src="assets/images/footer/flower01.png" alt="">
+    <img class="shape3" src="assets/images/footer/right-shape.png" alt="">
+    <div class="newslater-section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-6 col-md-8">
+            <div class="newslater-container">
+              <div class="newslater-wrapper">
+                <!-- newsletter intentionally removed -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-links">
+        <div class="row"><div class="col-lg-12"><hr class="hr"></div></div>
+        <div class="row">
+          <div class="col-lg-3 col-sm-6">
+            <div class="link-wrapper one">
+              <h4 class="f-l-title">Our Information</h4>
+              <ul class="f-solial-links">
+                <li><a href="about.html"><i class="fas fa-angle-double-right"></i>  About Us</a></li>
+                <li><a href="contact.html"><i class="fas fa-angle-double-right"></i> Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-sm-6">
+            <div class="link-wrapper four">
+              <h4 class="f-l-title">legal</h4>
+              <ul class="f-solial-links">
+                <li><a href="https://lovfly.com/terms-and-conditions.html"><i class="fas fa-angle-double-right"></i>  Terms and Conditions</a></li>
+                <li><a href="privacy-policy.html"><i class="fas fa-angle-double-right"></i>  Privacy policy </a></li>
+                <li><a><i class="fas fa-angle-double-right"></i> Refund Policy</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright-wrapper">
+        <div class="row"><div class="col-lg-12"><hr class="hr2"></div></div>
+        <div class="row">
+          <div class="col-lg-6 align-self-center">
+            <div class="copyr-text">
+              <span>Copyright © 2025.All Rights Reserved By</span>
+              <a href="#">Aadhvi corporation</a>
+            </div>
+          </div>
+          <div class="col-lg-6"></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/jquery-3.3.1.min.js"></script>
+  <script src="assets/js/modernizr-3.6.0.min.js"></script>
+  <script src="assets/js/plugins.js"></script>
+  <script src="assets/js/bootstrap.min.js"></script>
+  <script src="assets/js/heandline.js"></script>
+  <script src="assets/js/isotope.pkgd.min.js"></script>
+  <script src="assets/js/magnific-popup.min.js"></script>
+  <script src="assets/js/owl.carousel.min.js"></script>
+  <script src="assets/js/wow.min.js"></script>
+  <script src="assets/js/countdown.min.js"></script>
+  <script src="assets/js/odometer.min.js"></script>
+  <script src="assets/js/viewport.jquery.js"></script>
+  <script src="assets/js/nice-select.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+  

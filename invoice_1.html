@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Tax Invoice</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 20mm;
+            /* Safe page margin */
+        }
+
+        body {
+            font-family: "Helvetica Neue", Arial, sans-serif;
+            color: #111;
+            margin: 0;
+            padding: 0;
+            background: #fff;
+            font-size: 13px;
+        }
+
+        .paper {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .content {
+            padding: 10px;
+            background: #fffdf2;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .header {
+            width: 100%;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+
+        .title {
+            float: left;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .brand {
+            float: right;
+            text-align: right;
+            font-size: 12px;
+            line-height: 1.4;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #999;
+            margin: 8px 0;
+        }
+
+        .meta-row {
+            width: 100%;
+            margin: 4px 0;
+        }
+
+        .meta-label {
+            display: inline-block;
+            width: 160px;
+            font-weight: bold;
+        }
+
+        .meta-value {
+            display: inline-block;
+        }
+
+        .desc-head {
+            font-weight: bold;
+            margin-top: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .dotted {
+            border-top: 1px dotted #aaa;
+            margin: 6px 0;
+        }
+
+        .items,
+        .totals .row,
+        .final {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            margin: 4px 0;
+            font-size: 13px;
+        }
+
+        .final {
+            border-top: 1px dashed #aaa;
+            margin-top: 10px;
+            padding-top: 6px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .words {
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        .sign {
+            margin-top: 20px;
+            text-align: right;
+            font-size: 12px;
+        }
+
+        .auth {
+            font-style: italic;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 11px;
+            line-height: 1.4;
+        }
+
+        .footer a {
+            color: #111;
+            font-weight: bold;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="paper">
+        <div class="content">
+
+            <!-- header -->
+            <div class="header">
+                <div class="title">Tax Invoice</div>
+                <div class="brand">
+                    <img src="logo.png" alt="Vibely" style="height:40px;"><br>
+                    Mohalla Tech Private Limited<br>
+                    Bengaluru, Karnataka, 560103<br>
+                    GSTN: 29AAJCM5415D1ZI<br>
+                    HSN Code: 998439<br>
+                    Invoice #: SVB2509140019772
+                </div>
+            </div>
+            <hr>
+
+            <!-- meta -->
+            <div class="meta-row"><span class="meta-label">Name</span><span class="meta-value">: Sirisha</span></div>
+            <div class="meta-row"><span class="meta-label">User Id</span><span class="meta-value">: 4763734931</span>
+            </div>
+            <div class="meta-row"><span class="meta-label">Date</span><span class="meta-value">: September 14,
+                    2025</span></div>
+            <div class="meta-row"><span class="meta-label">Transaction ID #</span><span class="meta-value">:
+                    525714859091</span></div>
+            <div class="meta-row"><span class="meta-label">TRNX date &amp; time</span><span class="meta-value">:
+                    September 14, 2025, 2:13:18 pm</span></div>
+            <div class="meta-row"><span class="meta-label">Mode of payment</span><span class="meta-value">: UPI</span>
+            </div>
+            <div class="meta-row"><span class="meta-label">Place of Supply</span><span class="meta-value">: Telangana,
+                    India</span></div>
+            <hr>
+
+            <!-- items -->
+            <div class="desc-head">
+                <div>Description</div>
+                <div>Amount (INR)</div>
+            </div>
+            <div class="dotted"></div>
+            <div class="items">
+                <div>Vibely Coins Purchase (inclusive of GST)</div>
+                <div>₹ 360</div>
+            </div>
+            <div class="items">
+                <div>Less Discount</div>
+                <div>₹ 61</div>
+            </div>
+            <div class="items"><strong>Net Amount towards Coins Purchase (inclusive of GST)</strong><strong>₹
+                    299</strong></div>
+            <div class="dotted"></div>
+
+            <!-- totals -->
+            <div class="totals">
+                <div class="row">
+                    <div>Total Taxable Value – Coin Purchase*</div>
+                    <div>₹ 299</div>
+                </div>
+                <div class="row">
+                    <div>SGST @9%</div>
+                    <div>₹ 0</div>
+                </div>
+                <div class="row">
+                    <div>CGST @9%</div>
+                    <div>₹ 0</div>
+                </div>
+                <div class="row">
+                    <div>IGST @18%</div>
+                    <div>₹ 53.82</div>
+                </div>
+            </div>
+
+            <div class="final">
+                <div>Total</div>
+                <div>₹ 299</div>
+            </div>
+
+            <div class="words">Amount In Words: Two hundred-ninety nine Rupees Only</div>
+
+            <!-- sign -->
+            <div class="sign">
+                For Mohalla Tech Pvt Ltd<br><br>
+                <img src="signature.png" alt="Signature" style="height:40px;"><br>
+                <div class="auth">Authorized Signatory</div>
+            </div>
+
+            <!-- footer -->
+            <div class="footer">
+                Refer to <a href="https://vibely.co.in/privacy">https://vibely.co.in/privacy</a> and
+                <a href="https://vibely.co.in/terms">https://vibely.co.in/terms</a><br>
+                Tax payable on reverse charge – No<br>
+                <small>* In case of inter-state supply IGST will be applicable. Within state supplies are liable for
+                    CGST &amp; SGST</small>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
